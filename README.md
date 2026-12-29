@@ -7,3 +7,5 @@ Builds a realistic study timetable from the subjects, the exam date and the hone
 Run `/study-planner-simple` followed by your subjects, exam date and honest daily hours — or just say "Make me a study timetable".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
